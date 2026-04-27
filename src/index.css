@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 33% 97%;
+    --foreground: 15 25% 12%;
+
+    --card: 35 30% 95%;
+    --card-foreground: 15 25% 12%;
+
+    --popover: 30 33% 97%;
+    --popover-foreground: 15 25% 12%;
+
+    --primary: 16 25% 24%;
+    --primary-foreground: 40 60% 95%;
+
+    --secondary: 40 60% 90%;
+    --secondary-foreground: 16 25% 24%;
+
+    --muted: 35 20% 91%;
+    --muted-foreground: 15 10% 45%;
+
+    --accent: 43 74% 52%;
+    --accent-foreground: 15 25% 12%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 30 20% 85%;
+    --input: 30 20% 85%;
+    --ring: 16 25% 24%;
+
+    --radius: 0.75rem;
+
+    --coffee-dark: 16 25% 15%;
+    --coffee-medium: 16 25% 24%;
+    --coffee-light: 16 20% 35%;
+    --cream: 40 60% 95%;
+    --cream-dark: 40 40% 88%;
+    --burgundy: 16 30% 47%;
+    --gold: 43 74% 52%;
+    --green-veg: 95 52% 33%;
+
+    --sidebar-background: 16 25% 10%;
+    --sidebar-foreground: 40 60% 95%;
+    --sidebar-primary: 43 74% 52%;
+    --sidebar-primary-foreground: 15 25% 12%;
+    --sidebar-accent: 16 25% 18%;
+    --sidebar-accent-foreground: 40 60% 95%;
+    --sidebar-border: 16 20% 20%;
+    --sidebar-ring: 43 74% 52%;
+  }
+
+  .dark {
+    --background: 16 25% 8%;
+    --foreground: 40 40% 90%;
+
+    --card: 16 25% 12%;
+    --card-foreground: 40 40% 90%;
+
+    --popover: 16 25% 10%;
+    --popover-foreground: 40 40% 90%;
+
+    --primary: 40 60% 90%;
+    --primary-foreground: 16 25% 10%;
+
+    --secondary: 16 20% 18%;
+    --secondary-foreground: 40 40% 90%;
+
+    --muted: 16 15% 18%;
+    --muted-foreground: 30 15% 55%;
+
+    --accent: 43 74% 52%;
+    --accent-foreground: 16 25% 10%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 16 15% 20%;
+    --input: 16 15% 20%;
+    --ring: 40 60% 90%;
+
+    --coffee-dark: 16 25% 8%;
+    --coffee-medium: 16 20% 18%;
+    --coffee-light: 16 15% 30%;
+    --cream: 40 30% 85%;
+    --cream-dark: 40 20% 25%;
+    --burgundy: 16 25% 55%;
+    --gold: 43 74% 52%;
+    --green-veg: 95 52% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .font-playfair {
+    font-family: 'Playfair Display', serif;
+  }
+  .font-inter {
+    font-family: 'Inter', sans-serif;
+  }
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-[hsl(var(--gold))] to-[hsl(43,60%,65%)];
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
